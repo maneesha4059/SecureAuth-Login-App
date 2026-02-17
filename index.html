@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for better text rendering -->
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag for responsive design on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title displayed in browser tab -->
+    <title>Login - Authentication App</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Main container for the entire page -->
+    <div class="container">
+        <!-- Navigation bar with app title and navigation links -->
+        <nav class="navbar">
+            <div class="navbar-content">
+                <h1 class="app-title">🔐 SecureAuth</h1>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Login</a></li>
+                    <li><a href="signup.html">Signup</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main content area -->
+        <main class="main-content">
+            <!-- Login form wrapper with glassmorphism effect -->
+            <div class="form-container login-container">
+                <!-- Form header with title -->
+                <div class="form-header">
+                    <h2>Welcome Back</h2>
+                    <p>Login to your account</p>
+                </div>
+
+                <!-- Login form with input fields and validation -->
+                <form id="loginForm" class="auth-form" novalidate>
+                    <!-- Email input field -->
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">
+                            📧 Email Address
+                        </label>
+                        <input 
+                            type="email" 
+                            id="loginEmail" 
+                            name="email" 
+                            class="form-input" 
+                            placeholder="Enter your email"
+                            required
+                            autocomplete="email"
+                        >
+                        <!-- Error message container for email validation -->
+                        <span class="error-message" id="loginEmailError"></span>
+                    </div>
+
+                    <!-- Password input field -->
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">
+                            🔒 Password
+                        </label>
+                        <div class="password-wrapper">
+                            <input 
+                                type="password" 
+                                id="loginPassword" 
+                                name="password" 
+                                class="form-input" 
+                                placeholder="Enter your password"
+                                required
+                                autocomplete="current-password"
+                            >
+                            <!-- Toggle password visibility button -->
+                            <button 
+                                type="button" 
+                                class="toggle-password" 
+                                id="loginToggle"
+                                aria-label="Toggle password visibility"
+                            >
+                                👁️
+                            </button>
+                        </div>
+                        <!-- Error message container for password validation -->
+                        <span class="error-message" id="loginPasswordError"></span>
+                    </div>
+
+                    <!-- "Remember me" checkbox for user convenience -->
+                    <div class="checkbox-group">
+                        <input 
+                            type="checkbox" 
+                            id="rememberMe" 
+                            name="rememberMe"
+                            class="checkbox-input"
+                        >
+                        <label for="rememberMe" class="checkbox-label">Remember me</label>
+                    </div>
+
+                    <!-- Submit button with loading state support -->
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Login to Account
+                    </button>
+
+                    <!-- Success/Info message container -->
+                    <div class="success-message" id="loginSuccess" style="display: none;"></div>
+                </form>
+
+                <!-- Forgot password and signup links -->
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="signup.html" class="link">Sign up here</a></p>
+                    <p><a href="#" class="link">Forgot your password?</a></p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer section -->
+        <footer class="footer">
+            <p>&copy; 2026 SecureAuth. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </footer>
+    </div>
+
+    <!-- Link to external JavaScript file for form validation and functionality -->
+    <script src="js/validation.js"></script>
+</body>
+</html>
